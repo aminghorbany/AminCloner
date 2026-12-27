@@ -7,14 +7,14 @@ Think "run several accounts of the same app side by side": multiple browser prof
 chat/email/desktop clients, multiple game or tool sessions — without them fighting over a single
 shared config.
 
-- Tiny native desktop app (Tauri + Rust, ~9 MB, no Electron runtime of its own)
-- Per-instance data isolation (separate profile directories)
-- Dark / light UI, 6 pages, desktop shortcuts, backup/restore
-- MIT licensed, source fully included
+- 🪶 Tiny native desktop app (Tauri + Rust, ~9 MB, no Electron runtime of its own)
+- 🔒 Per-instance data isolation (separate profile directories)
+- 🌙 Dark / light UI, 6 pages, desktop shortcuts, backup/restore
+- 🆓 MIT licensed, source fully included
 
 ---
 
-## Download
+## ⬇️ Download
 
 Grab the latest build from the **Releases** page:
 
@@ -23,17 +23,17 @@ Grab the latest build from the **Releases** page:
 | `AminCloner.exe` | Portable — just double-click, no install | [Download](https://github.com/aminghorbany/AminCloner/releases/latest/download/AminCloner.exe) |
 | `AminCloner_0.1.0_x64-setup.exe` | NSIS installer | [Releases](https://github.com/aminghorbany/AminCloner/releases/latest) |
 
-> **First run note (portable exe):** Windows may show a warning because the binary is unsigned.
-> The portable build needs the Microsoft **WebView2 Runtime** (preinstalled on Windows 11 / recent
-> Windows 10). If it's missing, install it from Microsoft once.
+> **First run note (portable exe):** Windows may show a "developer mode / WebView2" warning because
+> the binary is unsigned. The portable build needs the Microsoft **WebView2 Runtime** (preinstalled
+> on Windows 11 / recent Windows 10). If it's missing, install it from Microsoft once.
 
 ---
 
-## Quick start
+## 🚀 Quick start
 
-1. **Add an application** — go to **Applications -> Add**, pick the program's `.exe`.
+1. **Add an application** — go to **Applications → Add**, pick the program's `.exe`.
    AminCloner records it and (when possible) its icon.
-2. **Create an instance** — go to **Instances -> Create Instance**, choose the application, give it a
+2. **Create an instance** — go to **Instances → Create Instance**, choose the application, give it a
    name and an accent color, and pick an **isolation strategy** (see below).
 3. **Launch** — click **Launch**. A new, independent copy of the app opens with its own data folder.
    Repeat to get as many parallel instances as you want — each remembers its own login.
@@ -43,7 +43,7 @@ instance or relaunch one you closed.
 
 ---
 
-## Isolation strategies
+## 🧩 Isolation strategies
 
 Different apps locate their data in different ways. Pick the strategy that matches the app:
 
@@ -60,7 +60,7 @@ Different apps locate their data in different ways. Pick the strategy that match
 
 ---
 
-## Sample tools included
+## 🧪 Sample tools included
 
 Two small, self-contained Rust apps are in the repo and are the reference proof that the isolation
 mechanism works:
@@ -81,7 +81,7 @@ CloneLauncher\target\release\CloneLauncher.exe `
 
 ---
 
-## Building from source
+## 🏗️ Building from source
 
 Requirements: **Node.js 18+**, **Rust** (MSVC or GNU toolchain), and the **Tauri 2** prerequisites
 for Windows.
@@ -104,13 +104,13 @@ ROADMAP.md            planned features
 
 ---
 
-## License
+## 📄 License
 
 Released under the **MIT License** — see [LICENSE](LICENSE).
 
 ---
 
-## راهنمای سریع (فارسی)
+## 🇮🇷 راهنمای سریع (فارسی)
 
 **AminCloner** یک ابزار رایگان و متن‌باز ویندوز برای اجرای **چند نمونه‌ی همزمان و مستقل از یک
 برنامه** است؛ هر نمونه دیتا، تنظیمات و لاگین جداگانه‌ی خودش را دارد.

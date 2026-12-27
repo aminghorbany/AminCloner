@@ -1,0 +1,43 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Dependencies / build output
+node_modules
+dist
+dist-ssr
+*.local
+
+# Rust / Tauri build artifacts
+src-tauri/target/
+src-tauri/gen/
+CloneDemo/target/
+CloneLauncher/target/
+target/
+
+# Packaged binaries (distributed via GitHub Releases, not committed)
+/InstanceForge.exe
+/AminCloner.exe
+/WebView2Loader.dll
+*-Setup.exe
+*.msi
+
+# Runtime data (created by the app under %APPDATA%/AminCloner)
+*.db
+*.db-*
+
+# Local clone experiments
+QwenWork-Clone*/
+clone-data/
+qwen-clones/
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
