@@ -20,12 +20,12 @@ Grab the latest build from the **Releases** page:
 
 | File | What it is | Link |
 |------|------------|------|
-| `AminCloner.exe` | Portable — just double-click, no install | [Download](https://github.com/aminghorbany/AminCloner/releases/latest/download/AminCloner.exe) |
-| `AminCloner_0.1.0_x64-setup.exe` | NSIS installer | [Releases](https://github.com/aminghorbany/AminCloner/releases/latest) |
+| `AminCloner-portable.zip` | Portable — extract, then run `AminCloner.exe` | [Download](https://github.com/aminghorbany/AminCloner/releases/latest/download/AminCloner-portable.zip) |
+| `AminCloner_0.1.0_x64-setup.exe` | NSIS installer (recommended) | [Download](https://github.com/aminghorbany/AminCloner/releases/latest/download/AminCloner_0.1.0_x64-setup.exe) |
 
-> **First run note (portable exe):** Windows may show a "developer mode / WebView2" warning because
-> the binary is unsigned. The portable build needs the Microsoft **WebView2 Runtime** (preinstalled
-> on Windows 11 / recent Windows 10). If it's missing, install it from Microsoft once.
+> **First run note:** the binary is unsigned, so Windows SmartScreen may warn — choose *Run anyway*.
+> The portable build needs the Microsoft **WebView2 Runtime** (preinstalled on Windows 11 / recent
+> Windows 10). If it's missing, install it from Microsoft once.
 
 ---
 
@@ -121,7 +121,7 @@ Released under the **MIT License** — see [LICENSE](LICENSE).
    متغیرهای محیطی می‌خوانند، Direct برای اجرای مستقیم).
 3. روی **Launch** بزنید. هر بار یک نمونه‌ی مستقل با لاگین جدا باز می‌شود.
 
-فایل قابل‌اجرای پرتابل `AminCloner.exe` را از بخش **Releases** دانلود کنید. چون باینری امضا نشده
+فایل قابل‌اجرا را از بخش **Releases** دانلود کنید: یا نصبی `AminCloner_0.1.0_x64-setup.exe` و یا پرتابل `AminCloner-portable.zip` (استخراج کنید و `AminCloner.exe` را اجرا کنید). چون باینری امضا نشده
 است، ویندوز ممکن است هشدار دهد؛ برای اجرای نسخه‌ی پرتابل به **WebView2 Runtime** مایکروسافت نیاز
 است (روی ویندوز ۱۱ معمولاً نصب است).
 
